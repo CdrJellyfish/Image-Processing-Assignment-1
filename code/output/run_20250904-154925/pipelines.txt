@@ -1,0 +1,6 @@
+Seed: 47421
+--- Best GA Pipeline ---
+unsharp(ksize=5,amount=0.227,sigma=1.427) → stretch(low=3,high=100) → gaussian(ksize=9,sigma=0.491)
+
+--- Best VNS Pipeline ---
+unsharp(ksize=4,amount=0.188,sigma=2.436) → gaussian(ksize=3,sigma=0.481) → stretch(low=13,high=96) → stretch(low=14,high=97) → unsharp(ksize=7,amount=0.875,sigma=0.570) → unsharp(ksize=9,amount=1.472,sigma=1.212) → unsharp(ksize=9,amount=0.433,sigma=0.790) → gaussian(ksize=4,sigma=1.180)
